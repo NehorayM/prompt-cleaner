@@ -1,0 +1,16 @@
+{
+  "name": "prompt-cleaner",
+  "version": "0.1.0",
+  "description": "Sends long Hebrew prompts to Claude as small images, for about 75% fewer tokens. Deterministic, no AI, no extra API key.",
+  "type": "module",
+  "bin": {
+    "prompt-cleaner": "./cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/engine.test.js test/image.test.js"
+  },
+  "engines": {
+    "node": ">=22.2"
+  },
+  "license": "SEE LICENSE IN LICENSE.md"
+}

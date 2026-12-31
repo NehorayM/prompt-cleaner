@@ -1,0 +1,5 @@
+{
+  "name": "prompt-cleaner",
+  "owner": { "name": "prompt-cleaner" },
+  "plugins": [{ "name": "prompt-cleaner", "source": "./", "description": "Deterministic prompt cleaner" }]
+}

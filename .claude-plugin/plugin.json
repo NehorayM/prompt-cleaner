@@ -1,0 +1,14 @@
+{
+  "name": "prompt-cleaner",
+  "version": "0.1.0",
+  "description": "Cleans long spoken prompts before they reach Claude. Deterministic rules, no AI, no API key.",
+  "userConfig": {
+    "level": {
+      "type": "string",
+      "title": "Level",
+      "description": "safe removes noise and exact repeats. strong also drops sentences that add little. telegraph turns Hebrew into English keywords: saves about half, can lose details.",
+      "options": ["safe", "strong", "telegraph"],
+      "default": "safe"
+    }
+  }
+}

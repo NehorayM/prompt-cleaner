@@ -1,0 +1,5 @@
+.claude-plugin/types/
+# Private planning notes
+plan.md
+__pycache__/
+node_modules/
